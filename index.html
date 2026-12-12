@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multimedia Lab - Sessions 04-07</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><p class="eyebrow">Multimedia Systems &amp; Programming</p><h1>Image Processing Lab</h1>
+<p class="sub">Sinai University &middot; Original session code, explained and executed</p><span id="status" class="badge">Checking&hellip;</span></header>
+<main>
+<section class="upload glass" id="drop"><img id="preview" alt=""><div><h2>Your image</h2>
+<p>The original code of every session runs on this image.</p>
+<label class="btn">Choose image<input type="file" id="pick" accept="image/*" hidden></label><button class="btn alt" id="sample">Use sample</button></div></section>
+<nav id="tabs"></nav>
+<section class="info glass"><div><h2 id="t"></h2><a id="src" target="_blank">Open the original .py file</a></div><button class="btn" id="all">Run all</button></section>
+<section id="out"></section></main>
+<footer>Prepared by <b>Your Name</b> &middot; Instructor: Eng. Muhammad Ali Abdul Kareem</footer>
+<script src="sessions-data.js"></script><script src="sample-data.js"></script><script src="engine.js"></script><script src="lab.js"></script><script src="app.js"></script><script>
+// Self-check: tells you which file is missing when the repository was not fully uploaded.
+(function () {
+  const need = {'sessions-data.js': typeof SESSIONS_SRC, 'sample-data.js': typeof SAMPLE_DATA_URL, 'engine.js': typeof JS, 'lab.js': typeof LAB, 'app.js': typeof S};
+  const miss = Object.keys(need).filter(k => need[k] === 'undefined');
+  if (miss.length) { const d = document.createElement('div'); d.style.cssText = 'background:#7f1d1d;color:#fff;padding:14px;text-align:center;font:14px sans-serif';
+    d.textContent = 'Missing or broken files: ' + miss.join(', ') + ' - upload ALL project files next to index.html in the repository.'; document.body.prepend(d); }
+})();
+</script>
+</body></html>
